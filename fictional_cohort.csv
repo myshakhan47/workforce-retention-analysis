@@ -1,0 +1,321 @@
+employee_id,opening_department,departed_in_quarter
+1,Operations,0
+2,Operations,0
+3,Operations,1
+4,Operations,
+5,Operations,0
+6,Operations,0
+7,Operations,0
+8,Operations,1
+9,Operations,0
+10,Operations,0
+11,Operations,0
+12,Operations,0
+13,Operations,0
+14,Operations,0
+15,Operations,0
+16,Operations,1
+17,Operations,0
+18,Operations,0
+19,Operations,0
+20,Operations,1
+21,Operations,
+22,Operations,1
+23,Operations,1
+24,Operations,0
+25,Operations,0
+26,Operations,1
+27,Operations,0
+28,Operations,0
+29,Operations,1
+30,Operations,1
+31,Operations,1
+32,Operations,0
+33,Operations,0
+34,Operations,0
+35,Operations,0
+36,Operations,0
+37,Operations,0
+38,Operations,0
+39,Operations,0
+40,Operations,0
+41,Operations,1
+42,Operations,1
+43,Operations,0
+44,Operations,0
+45,Operations,0
+46,Operations,0
+47,Operations,0
+48,Operations,1
+49,Operations,0
+50,Operations,0
+51,Operations,0
+52,Operations,0
+53,Operations,0
+54,Operations,0
+55,Operations,1
+56,Operations,0
+57,Operations,0
+58,Operations,1
+59,Operations,0
+60,Operations,1
+61,Operations,0
+62,Operations,1
+63,Operations,0
+64,Operations,0
+65,Operations,1
+66,Operations,
+67,Operations,0
+68,Operations,0
+69,Operations,0
+70,Operations,0
+71,Operations,0
+72,Operations,1
+73,Operations,0
+74,Operations,0
+75,Operations,1
+76,Operations,1
+77,Operations,0
+78,Operations,0
+79,Operations,0
+80,Operations,0
+81,Operations,0
+82,Operations,0
+83,Operations,0
+84,Operations,0
+85,Operations,0
+86,Operations,0
+87,Operations,0
+88,Operations,0
+89,Operations,0
+90,Operations,0
+91,Operations,0
+92,Operations,0
+93,Operations,0
+94,Operations,0
+95,Operations,0
+96,Operations,1
+97,Customer Support,0
+98,Customer Support,1
+99,Customer Support,0
+100,Customer Support,0
+101,Customer Support,0
+102,Customer Support,0
+103,Customer Support,0
+104,Customer Support,0
+105,Customer Support,0
+106,Customer Support,1
+107,Customer Support,0
+108,Customer Support,0
+109,Customer Support,1
+110,Customer Support,0
+111,Customer Support,0
+112,Customer Support,0
+113,Customer Support,0
+114,Customer Support,1
+115,Customer Support,0
+116,Customer Support,0
+117,Customer Support,0
+118,Customer Support,
+119,Customer Support,1
+120,Customer Support,0
+121,Customer Support,
+122,Customer Support,0
+123,Customer Support,1
+124,Customer Support,1
+125,Customer Support,0
+126,Customer Support,0
+127,Customer Support,1
+128,Customer Support,0
+129,Customer Support,0
+130,Customer Support,0
+131,Customer Support,1
+132,Customer Support,0
+133,Customer Support,0
+134,Customer Support,0
+135,Customer Support,0
+136,Customer Support,1
+137,Customer Support,1
+138,Customer Support,0
+139,Customer Support,1
+140,Customer Support,1
+141,Customer Support,0
+142,Customer Support,0
+143,Customer Support,0
+144,Customer Support,1
+145,Customer Support,0
+146,Customer Support,0
+147,Customer Support,0
+148,Customer Support,0
+149,Customer Support,1
+150,Customer Support,1
+151,Customer Support,1
+152,Customer Support,0
+153,Customer Support,0
+154,Customer Support,0
+155,Customer Support,0
+156,Customer Support,0
+157,Customer Support,0
+158,Customer Support,0
+159,Customer Support,0
+160,Customer Support,0
+161,Customer Support,0
+162,Customer Support,0
+163,Customer Support,0
+164,Customer Support,0
+165,Customer Support,1
+166,Customer Support,0
+167,Customer Support,0
+168,Customer Support,0
+169,Customer Support,0
+170,Customer Support,1
+171,Customer Support,0
+172,Customer Support,0
+173,Customer Support,0
+174,Customer Support,0
+175,Sales,0
+176,Sales,0
+177,Sales,0
+178,Sales,0
+179,Sales,0
+180,Sales,0
+181,Sales,0
+182,Sales,1
+183,Sales,0
+184,Sales,0
+185,Sales,0
+186,Sales,0
+187,Sales,0
+188,Sales,0
+189,Sales,0
+190,Sales,0
+191,Sales,0
+192,Sales,0
+193,Sales,1
+194,Sales,0
+195,Sales,0
+196,Sales,0
+197,Sales,0
+198,Sales,0
+199,Sales,0
+200,Sales,0
+201,Sales,0
+202,Sales,0
+203,Sales,0
+204,Sales,1
+205,Sales,0
+206,Sales,
+207,Sales,0
+208,Sales,0
+209,Sales,0
+210,Sales,1
+211,Sales,0
+212,Sales,0
+213,Sales,0
+214,Sales,0
+215,Sales,0
+216,Sales,1
+217,Sales,0
+218,Sales,0
+219,Sales,0
+220,Sales,0
+221,Sales,0
+222,Sales,0
+223,Sales,0
+224,Sales,1
+225,Sales,0
+226,Sales,
+227,Sales,0
+228,Sales,0
+229,Sales,1
+230,Sales,1
+231,Sales,0
+232,Sales,0
+233,Sales,0
+234,Sales,1
+235,Sales,0
+236,Sales,1
+237,Sales,0
+238,Sales,0
+239,Sales,0
+240,Sales,0
+241,Sales,0
+242,Sales,1
+243,Sales,0
+244,Sales,0
+245,Sales,0
+246,Sales,0
+247,Finance,0
+248,Finance,0
+249,Finance,0
+250,Finance,1
+251,Finance,
+252,Finance,0
+253,Finance,1
+254,Finance,0
+255,Finance,0
+256,Finance,0
+257,Finance,0
+258,Finance,1
+259,Finance,0
+260,Finance,0
+261,Finance,0
+262,Finance,0
+263,Finance,0
+264,Finance,0
+265,Finance,0
+266,Finance,0
+267,Finance,0
+268,Finance,0
+269,Finance,0
+270,Finance,1
+271,Finance,0
+272,Finance,0
+273,Finance,0
+274,Finance,0
+275,Finance,0
+276,Finance,0
+277,Finance,0
+278,Finance,0
+279,Finance,0
+280,Finance,0
+281,Finance,0
+282,Finance,0
+283,Finance,0
+284,Finance,1
+285,Finance,0
+286,Finance,0
+287,Finance,0
+288,Finance,0
+289,Finance,1
+290,Finance,0
+291,Finance,0
+292,Finance,1
+293,Finance,0
+294,Finance,0
+295,Finance,0
+296,Finance,0
+297,Finance,0
+298,Finance,0
+299,Finance,0
+300,Finance,0
+301,People,1
+302,People,0
+303,People,1
+304,People,0
+305,People,0
+306,People,0
+307,People,1
+308,People,
+309,People,0
+310,People,0
+311,People,0
+312,People,0
+313,People,0
+314,People,0
+315,People,0
+316,People,0
+317,,1
+318,,0
+319,,0
+320,,
