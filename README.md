@@ -1,3 +1,5 @@
+[Mysha Fahmida Khan · Analytics portfolio](PORTFOLIO.md) / [Retail dashboard and SQL cases](business/)
+
 # Workforce Retention Analysis | SQL
 
 ![Chart: Customer Support has the highest fictional observed departure share at 25.0%.](results-preview.png)

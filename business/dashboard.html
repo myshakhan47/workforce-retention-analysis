@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retail review | Mysha Fahmida Khan</title>
+<style>
+body{margin:5% auto;padding:0 5%;max-width:960px;background:#f4f4ed;color:#122f39;font:17px/1.6 system-ui}h1{font:clamp(35px,6vw,64px) Georgia;margin:12px 0}small{letter-spacing:2px;color:#11695e}button,select{padding:10px 14px;border:1px solid #b4caca;background:white;color:inherit;font:inherit;border-radius:8px;margin:4px 2px}button[aria-pressed=true]{background:#123744;color:white}article{background:white;border-radius:16px;padding:4%;margin:20px 0}i{display:block;background:#14786b;height:17px;border-radius:3px;margin:6px 0 16px}strong{float:right}section{overflow:auto}table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:right;padding:10px;border-bottom:1px solid #d8dfdf}td:first-child,th:first-child{text-align:left}p{max-width:70ch}button,select{cursor:pointer}
+</style>
+<small>MYSHA FAHMIDA KHAN / BUSINESS INTELLIGENCE</small>
+<h1>Retail operating review</h1>
+Fictional quarter · 1,200 orders · 600 applications
+<nav></nav><article><h2></h2><label>Compare <select></select></label><div aria-live="polite" id="chart"></div><p></p><section><table></table></section></article>
+<footer>Simulation only · USD · Percentages use the denominator within each row. Bars start at zero and scale to the largest visible amount or 100%.</footer>
+<script>
+const reports={"sales": [["channel", "orders", "sales_usd", "contribution_usd", "margin_pct"], [["Web", 745, 86046, 13229, 15.4], ["Store", 455, 45756, 12205, 26.7]]], "customers": [["frequency", "buyers", "orders", "sales_usd", "spend_per_buyer_usd"], [["Once", 198, 198, 21053, 106.33], ["Twice", 161, 322, 35233, 218.84], ["Three or more", 187, 680, 75516, 403.83]]], "delivery": [["channel", "orders", "late_orders", "late_pct", "excess_days"], [["Web", 745, 279, 37.4, 406], ["Store", 455, 83, 18.2, 83]]], "hiring": [["source", "applications", "interviews", "offers", "hires", "hire_pct"], [["Referral", 134, 67, 28, 21, 15.7], ["Campus", 189, 57, 25, 20, 10.6], ["Board", 277, 52, 20, 19, 6.9]]]};
+const views=[
+['Sales','Which channel keeps more per dollar?',4,'Web leads in sales but earns just $1,024 more contribution than stores. Review the $13 web handling assumption before expanding online promotions.'],
+['Customers','How concentrated is spending?',3,'187 frequent buyers account for 57.3% of sales. Test a second-order reminder with a randomized holdout among first-time purchasers.'],
+['Delivery','Where are orders missing the four-day target?',3,'Web accounts for 406 of 489 excess days. Split dispatch time from carrier time before changing providers.'],
+['Hiring','Which sources convert applications into hires?',5,'Referrals lead on conversion. The board supplies 19 hires despite a lower rate. Compare cost per hire and job mix before shifting budget.']];
+const get=s=>document.querySelector(s), select=get('select');
+const label=s=>s.replaceAll('_',' ').replace('pct','%').replace('usd','USD');
+function show(index){
+ const [headers,rows]=Object.values(reports)[index];
+ const [name,title,metric,note]=views[index];
+ get('nav').innerHTML=views.map(([n],j)=>'<button aria-pressed="'+(index===j)+'" onclick="show('+j+')">'+n+'</button>').join('');
+ get('h2').textContent=title;
+ get('p').textContent=note;
+ select.innerHTML=headers.slice(1).map(h=>'<option>'+label(h)+'</option>').join('');
+ select.selectedIndex=metric-1;
+ function format(v,k){return (headers[k].endsWith('usd')?'$':'')+v.toLocaleString('en-US')+(headers[k].endsWith('pct')?'%':'')}
+ select.onchange=()=>{
+ const k=select.selectedIndex+1, max=headers[k].endsWith('pct')?100:Math.max(...rows.map(r=>r[k]));
+ get('#chart').innerHTML=rows.map(r=>'<br>'+r[0]+'<strong>'+format(r[k],k)+'</strong><i style="width:'+100*r[k]/max+'%"></i>').join('')};
+ select.onchange();
+ get('table').innerHTML='<tr>'+headers.map(h=>'<th>'+label(h)+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map((v,k)=>'<td>'+format(v,k)+'</td>').join('')+'</tr>').join('');
+}
+show(0);
+</script></html>
