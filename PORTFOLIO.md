@@ -10,7 +10,7 @@ I build reports for people deciding where to look first. My work starts with a b
 
 [Explore the research](https://github.com/myshakhan47/nyc-311-heating-dashboard) · [Download interactive dashboard](https://github.com/myshakhan47/nyc-311-heating-dashboard/raw/refs/heads/main/dashboard.html)
 
-Across 622,251 public requests, the share missing a closure date rose from 1.51% to 3.26%. I traced nearly 72% of the net increase in missing dates to the Bronx. The analysis identifies records to audit before measuring response times.
+Across 622,251 public requests, the share missing a closure date rose from 1.51% to 3.26%. I traced nearly 72% of the net increase in missing dates to the Bronx. [Matching 40 borough and month groups](https://github.com/myshakhan47/nyc-311-heating-dashboard/tree/main/research) showed that the later rate stayed at 3.22% after adjustment, compared with 1.51% in the earlier season.
 
 ## Business case studies
 

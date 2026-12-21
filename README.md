@@ -2,9 +2,11 @@
 
 # Workforce Retention Analysis | SQL
 
-![Chart: Customer Support has the highest fictional observed departure share at 25.0%.](results-preview.png)
+**Where should HR start?** Customer Support had the highest departure share. Operations lost the most people. The choice depends on whether the objective is to investigate relative risk or plan replacement capacity.
 
-[Decision brief and quality checks](BUSINESS-BRIEF.md)
+[Compare the SQL results](department_results.csv) · [Read the decision brief](BUSINESS-BRIEF.md) · [Explore my NYC 311 research](https://github.com/myshakhan47/nyc-311-heating-dashboard/tree/main/research)
+
+![Chart: Customer Support has the highest fictional observed departure share at 25.0%.](results-preview.png)
 
 **Business question:** Which departments should an HR business partner investigate first for potential retention issues?
 
