@@ -1,0 +1,289 @@
+invoice_id,supplier,issue,invoice_amount,days_to_due,paid,cycle_days,overdue_amount
+INV-1-001,Northstar,None,4229,17,1,9,0
+INV-1-002,Northstar,None,934,-6,1,22,0
+INV-1-003,Northstar,Missing PO,8501,-5,0,0,8501
+INV-1-004,Northstar,Missing PO,4629,24,1,21,0
+INV-1-005,Northstar,Approval pending,4814,6,1,19,0
+INV-1-006,Northstar,None,8978,21,1,15,0
+INV-1-007,Northstar,Approval pending,307,23,1,15,0
+INV-1-008,Northstar,Missing PO,388,20,1,34,0
+INV-1-009,Northstar,None,1710,-3,1,23,0
+INV-1-010,Northstar,Missing PO,8100,-3,1,20,0
+INV-1-011,Northstar,Price discrepancy,1850,2,0,0,0
+INV-1-012,Northstar,Price discrepancy,886,27,1,17,0
+INV-1-013,Northstar,Price discrepancy,1149,7,0,0,0
+INV-1-014,Northstar,None,1587,11,1,14,0
+INV-1-015,Northstar,Price discrepancy,2634,5,1,25,0
+INV-1-016,Northstar,Missing PO,2068,-21,0,0,2068
+INV-1-017,Northstar,Approval pending,7624,-11,1,17,0
+INV-1-018,Northstar,Missing PO,6745,-3,1,21,0
+INV-1-019,Northstar,Approval pending,1405,3,0,0,0
+INV-1-020,Northstar,Missing PO,6053,-20,1,19,0
+INV-1-021,Northstar,Price discrepancy,2047,7,0,0,0
+INV-1-022,Northstar,Missing PO,8923,10,0,0,0
+INV-1-023,Northstar,Missing PO,5224,-13,1,17,0
+INV-1-024,Northstar,None,3871,20,1,12,0
+INV-1-025,Northstar,Approval pending,6550,26,1,32,0
+INV-1-026,Northstar,None,531,-6,0,0,531
+INV-1-027,Northstar,Approval pending,2691,-19,0,0,2691
+INV-1-028,Northstar,None,1654,3,1,24,0
+INV-1-029,Northstar,Price discrepancy,5634,-8,1,18,0
+INV-1-030,Northstar,Price discrepancy,8778,19,0,0,0
+INV-1-031,Northstar,Price discrepancy,6356,27,1,34,0
+INV-1-032,Northstar,Missing PO,8299,3,1,33,0
+INV-1-033,Northstar,Missing PO,2670,15,0,0,0
+INV-1-034,Northstar,Missing PO,7753,2,0,0,0
+INV-1-035,Northstar,None,5462,-15,1,11,0
+INV-1-036,Northstar,None,8887,14,1,5,0
+INV-1-037,Northstar,None,2074,-4,1,8,0
+INV-1-038,Northstar,Approval pending,1917,13,0,0,0
+INV-1-039,Northstar,None,2116,-3,1,18,0
+INV-1-040,Northstar,Missing PO,6621,-15,1,33,0
+INV-1-041,Northstar,Approval pending,7841,1,1,22,0
+INV-1-042,Northstar,Approval pending,8778,12,1,17,0
+INV-1-043,Northstar,Approval pending,8669,-17,0,0,8669
+INV-1-044,Northstar,Missing PO,6993,-14,0,0,6993
+INV-1-045,Northstar,Missing PO,8166,13,0,0,0
+INV-1-046,Northstar,Missing PO,5210,25,0,0,0
+INV-1-047,Northstar,None,390,4,1,22,0
+INV-1-048,Northstar,None,597,1,1,21,0
+INV-1-049,Northstar,Approval pending,7956,14,0,0,0
+INV-1-050,Northstar,Price discrepancy,2829,-17,0,0,2829
+INV-1-051,Northstar,Approval pending,398,20,0,0,0
+INV-1-052,Northstar,Price discrepancy,8454,14,1,33,0
+INV-1-053,Northstar,Approval pending,5021,-22,0,0,5021
+INV-1-054,Northstar,Approval pending,873,-14,1,30,0
+INV-1-055,Northstar,Approval pending,1087,-21,1,18,0
+INV-1-056,Northstar,Approval pending,7382,28,1,18,0
+INV-1-057,Northstar,Missing PO,8292,17,1,19,0
+INV-1-058,Northstar,Price discrepancy,7704,-15,1,27,0
+INV-1-059,Northstar,Missing PO,4811,-13,0,0,4811
+INV-1-060,Northstar,Missing PO,5907,11,0,0,0
+INV-1-061,Northstar,Price discrepancy,4716,24,1,33,0
+INV-1-062,Northstar,Missing PO,6456,16,1,25,0
+INV-1-063,Northstar,Missing PO,4988,13,1,24,0
+INV-1-064,Northstar,Price discrepancy,5915,20,1,32,0
+INV-1-065,Northstar,Price discrepancy,8932,21,0,0,0
+INV-1-066,Northstar,Missing PO,3466,15,0,0,0
+INV-1-067,Northstar,None,6168,8,1,12,0
+INV-1-068,Northstar,None,1503,14,1,13,0
+INV-1-069,Northstar,Price discrepancy,4385,-6,1,28,0
+INV-1-070,Northstar,Approval pending,7232,-2,1,20,0
+INV-1-071,Northstar,None,8426,27,1,6,0
+INV-1-072,Northstar,Price discrepancy,274,25,0,0,0
+INV-2-001,Meridian,Price discrepancy,7695,20,1,21,0
+INV-2-002,Meridian,Approval pending,2704,-10,0,0,2704
+INV-2-003,Meridian,Approval pending,1157,26,1,26,0
+INV-2-004,Meridian,Missing PO,8045,-12,0,0,8045
+INV-2-005,Meridian,Price discrepancy,5148,-15,0,0,5148
+INV-2-006,Meridian,Approval pending,3592,3,1,25,0
+INV-2-007,Meridian,Missing PO,5134,-22,1,31,0
+INV-2-008,Meridian,Price discrepancy,4224,-19,0,0,4224
+INV-2-009,Meridian,None,7523,23,1,24,0
+INV-2-010,Meridian,Price discrepancy,4307,-5,0,0,4307
+INV-2-011,Meridian,Missing PO,3625,-9,0,0,3625
+INV-2-012,Meridian,Price discrepancy,5598,-2,0,0,5598
+INV-2-013,Meridian,Approval pending,8155,-18,0,0,8155
+INV-2-014,Meridian,Approval pending,5256,-17,0,0,5256
+INV-2-015,Meridian,Approval pending,759,9,1,20,0
+INV-2-016,Meridian,None,4045,-13,0,0,4045
+INV-2-017,Meridian,None,2036,28,0,0,0
+INV-2-018,Meridian,Missing PO,3483,-20,0,0,3483
+INV-2-019,Meridian,Approval pending,8542,-16,0,0,8542
+INV-2-020,Meridian,Missing PO,1284,9,0,0,0
+INV-2-021,Meridian,Price discrepancy,5688,-12,0,0,5688
+INV-2-022,Meridian,Approval pending,1177,17,1,27,0
+INV-2-023,Meridian,None,8499,18,1,13,0
+INV-2-024,Meridian,None,7359,-14,1,9,0
+INV-2-025,Meridian,Approval pending,8088,27,1,20,0
+INV-2-026,Meridian,Approval pending,5771,17,1,20,0
+INV-2-027,Meridian,Approval pending,7472,-8,0,0,7472
+INV-2-028,Meridian,None,7125,-3,1,24,0
+INV-2-029,Meridian,Price discrepancy,7540,15,0,0,0
+INV-2-030,Meridian,Missing PO,2601,26,1,30,0
+INV-2-031,Meridian,Approval pending,5888,-3,0,0,5888
+INV-2-032,Meridian,Approval pending,4554,27,0,0,0
+INV-2-033,Meridian,None,4120,-16,0,0,4120
+INV-2-034,Meridian,Price discrepancy,2333,-1,0,0,2333
+INV-2-035,Meridian,Approval pending,6952,24,0,0,0
+INV-2-036,Meridian,Missing PO,4750,-9,1,25,0
+INV-2-037,Meridian,Approval pending,5231,27,0,0,0
+INV-2-038,Meridian,Missing PO,1356,5,1,19,0
+INV-2-039,Meridian,Missing PO,475,-2,1,15,0
+INV-2-040,Meridian,None,8437,-17,1,13,0
+INV-2-041,Meridian,Missing PO,4237,6,1,21,0
+INV-2-042,Meridian,Missing PO,5730,0,0,0,0
+INV-2-043,Meridian,None,2550,14,1,24,0
+INV-2-044,Meridian,Approval pending,6361,23,0,0,0
+INV-2-045,Meridian,Missing PO,1774,-14,0,0,1774
+INV-2-046,Meridian,Approval pending,1330,-18,1,30,0
+INV-2-047,Meridian,None,5668,-15,1,10,0
+INV-2-048,Meridian,Price discrepancy,237,14,1,16,0
+INV-2-049,Meridian,Missing PO,899,24,0,0,0
+INV-2-050,Meridian,Price discrepancy,3067,-15,0,0,3067
+INV-2-051,Meridian,None,6784,25,1,12,0
+INV-2-052,Meridian,Approval pending,5007,9,0,0,0
+INV-2-053,Meridian,None,5694,-21,1,18,0
+INV-2-054,Meridian,Price discrepancy,7607,5,0,0,0
+INV-2-055,Meridian,None,6322,23,1,7,0
+INV-2-056,Meridian,None,4868,21,1,16,0
+INV-2-057,Meridian,Missing PO,5487,4,1,15,0
+INV-2-058,Meridian,None,807,1,1,18,0
+INV-2-059,Meridian,Price discrepancy,3102,23,0,0,0
+INV-2-060,Meridian,Price discrepancy,5292,-2,1,25,0
+INV-2-061,Meridian,Price discrepancy,8715,-14,1,19,0
+INV-2-062,Meridian,None,5483,22,1,12,0
+INV-2-063,Meridian,None,1302,-20,1,7,0
+INV-2-064,Meridian,Missing PO,5893,16,0,0,0
+INV-2-065,Meridian,None,2315,12,1,6,0
+INV-2-066,Meridian,Approval pending,1626,1,0,0,0
+INV-2-067,Meridian,Missing PO,5789,-9,0,0,5789
+INV-2-068,Meridian,Approval pending,7533,12,0,0,0
+INV-2-069,Meridian,Missing PO,5742,28,1,15,0
+INV-2-070,Meridian,Approval pending,7791,-11,1,18,0
+INV-2-071,Meridian,Approval pending,7329,19,1,32,0
+INV-2-072,Meridian,Missing PO,4981,0,0,0,0
+INV-3-001,Harbor,Missing PO,6899,-14,0,0,6899
+INV-3-002,Harbor,None,950,-2,1,12,0
+INV-3-003,Harbor,Missing PO,2180,19,0,0,0
+INV-3-004,Harbor,None,2598,19,1,16,0
+INV-3-005,Harbor,Approval pending,4267,17,0,0,0
+INV-3-006,Harbor,Missing PO,7341,2,1,26,0
+INV-3-007,Harbor,Approval pending,3989,27,0,0,0
+INV-3-008,Harbor,Missing PO,2680,11,0,0,0
+INV-3-009,Harbor,None,5827,28,1,12,0
+INV-3-010,Harbor,Missing PO,1213,25,1,25,0
+INV-3-011,Harbor,Missing PO,8124,-2,0,0,8124
+INV-3-012,Harbor,Price discrepancy,414,-17,1,32,0
+INV-3-013,Harbor,Missing PO,4541,10,0,0,0
+INV-3-014,Harbor,Approval pending,1755,26,0,0,0
+INV-3-015,Harbor,Price discrepancy,6764,-11,1,20,0
+INV-3-016,Harbor,Price discrepancy,2690,0,0,0,0
+INV-3-017,Harbor,Missing PO,474,-19,0,0,474
+INV-3-018,Harbor,None,3068,-3,1,13,0
+INV-3-019,Harbor,Missing PO,2029,6,0,0,0
+INV-3-020,Harbor,Price discrepancy,876,-15,0,0,876
+INV-3-021,Harbor,None,6452,-19,1,13,0
+INV-3-022,Harbor,Price discrepancy,3365,20,1,31,0
+INV-3-023,Harbor,Approval pending,3673,22,1,31,0
+INV-3-024,Harbor,Approval pending,8592,26,1,23,0
+INV-3-025,Harbor,Missing PO,4913,-11,1,30,0
+INV-3-026,Harbor,None,2106,-10,0,0,2106
+INV-3-027,Harbor,Missing PO,4420,13,1,29,0
+INV-3-028,Harbor,None,4166,-10,1,16,0
+INV-3-029,Harbor,Price discrepancy,2267,1,1,26,0
+INV-3-030,Harbor,Price discrepancy,6651,25,1,14,0
+INV-3-031,Harbor,None,4870,-6,1,21,0
+INV-3-032,Harbor,Missing PO,6665,6,1,32,0
+INV-3-033,Harbor,None,5054,26,1,7,0
+INV-3-034,Harbor,None,6814,17,1,12,0
+INV-3-035,Harbor,None,3690,-3,1,15,0
+INV-3-036,Harbor,Approval pending,4666,7,0,0,0
+INV-3-037,Harbor,Missing PO,1717,15,0,0,0
+INV-3-038,Harbor,Price discrepancy,1486,13,1,22,0
+INV-3-039,Harbor,Missing PO,266,-16,0,0,266
+INV-3-040,Harbor,None,4707,5,0,0,0
+INV-3-041,Harbor,None,3595,26,0,0,0
+INV-3-042,Harbor,Missing PO,8912,-12,0,0,8912
+INV-3-043,Harbor,None,5017,22,1,22,0
+INV-3-044,Harbor,Approval pending,2961,-13,0,0,2961
+INV-3-045,Harbor,None,1008,0,1,8,0
+INV-3-046,Harbor,None,7699,-9,1,9,0
+INV-3-047,Harbor,None,4859,22,0,0,0
+INV-3-048,Harbor,Price discrepancy,1975,26,1,27,0
+INV-3-049,Harbor,Approval pending,6532,-14,1,15,0
+INV-3-050,Harbor,None,818,10,1,10,0
+INV-3-051,Harbor,Missing PO,5861,-6,1,16,0
+INV-3-052,Harbor,None,7548,23,1,11,0
+INV-3-053,Harbor,None,2380,-2,1,8,0
+INV-3-054,Harbor,None,975,-11,1,17,0
+INV-3-055,Harbor,Missing PO,4502,-14,1,33,0
+INV-3-056,Harbor,Price discrepancy,6185,9,0,0,0
+INV-3-057,Harbor,None,2942,-5,1,17,0
+INV-3-058,Harbor,None,7136,-10,1,6,0
+INV-3-059,Harbor,Price discrepancy,4791,-2,0,0,4791
+INV-3-060,Harbor,Approval pending,4619,-21,0,0,4619
+INV-3-061,Harbor,None,4623,23,0,0,0
+INV-3-062,Harbor,Approval pending,7609,17,0,0,0
+INV-3-063,Harbor,Approval pending,2976,21,1,28,0
+INV-3-064,Harbor,Approval pending,1324,-16,0,0,1324
+INV-3-065,Harbor,Approval pending,3883,-18,0,0,3883
+INV-3-066,Harbor,Missing PO,7966,-14,1,16,0
+INV-3-067,Harbor,Missing PO,8472,24,0,0,0
+INV-3-068,Harbor,Missing PO,5572,17,0,0,0
+INV-3-069,Harbor,Approval pending,3939,-14,0,0,3939
+INV-3-070,Harbor,Price discrepancy,6927,-11,0,0,6927
+INV-3-071,Harbor,Price discrepancy,6198,-14,1,20,0
+INV-3-072,Harbor,Approval pending,4760,26,0,0,0
+INV-4-001,Summit,Price discrepancy,664,14,1,16,0
+INV-4-002,Summit,Price discrepancy,1971,22,1,33,0
+INV-4-003,Summit,Missing PO,4272,6,0,0,0
+INV-4-004,Summit,Price discrepancy,6507,2,1,19,0
+INV-4-005,Summit,Price discrepancy,6484,-19,0,0,6484
+INV-4-006,Summit,Missing PO,2059,27,1,27,0
+INV-4-007,Summit,Price discrepancy,485,-22,0,0,485
+INV-4-008,Summit,Missing PO,1022,-15,0,0,1022
+INV-4-009,Summit,None,2972,-13,1,9,0
+INV-4-010,Summit,Price discrepancy,3356,3,1,30,0
+INV-4-011,Summit,Price discrepancy,6737,13,1,22,0
+INV-4-012,Summit,None,6706,0,1,24,0
+INV-4-013,Summit,Approval pending,1336,9,1,32,0
+INV-4-014,Summit,Approval pending,8731,-6,1,27,0
+INV-4-015,Summit,Approval pending,6558,-3,0,0,6558
+INV-4-016,Summit,None,4152,-8,1,8,0
+INV-4-017,Summit,None,5697,-20,1,14,0
+INV-4-018,Summit,Price discrepancy,4937,20,0,0,0
+INV-4-019,Summit,Approval pending,1143,-19,0,0,1143
+INV-4-020,Summit,None,6043,3,1,23,0
+INV-4-021,Summit,Missing PO,1607,-9,1,31,0
+INV-4-022,Summit,None,3490,8,1,8,0
+INV-4-023,Summit,None,3844,-5,1,19,0
+INV-4-024,Summit,Approval pending,7772,18,1,26,0
+INV-4-025,Summit,Missing PO,8180,5,0,0,0
+INV-4-026,Summit,Price discrepancy,1305,-5,1,29,0
+INV-4-027,Summit,Price discrepancy,3723,16,0,0,0
+INV-4-028,Summit,None,2515,9,1,20,0
+INV-4-029,Summit,Price discrepancy,2889,21,0,0,0
+INV-4-030,Summit,Missing PO,882,-16,0,0,882
+INV-4-031,Summit,Price discrepancy,739,-19,0,0,739
+INV-4-032,Summit,None,506,8,1,17,0
+INV-4-033,Summit,Price discrepancy,4629,-9,1,18,0
+INV-4-034,Summit,Price discrepancy,5072,-15,0,0,5072
+INV-4-035,Summit,Missing PO,6774,-7,1,27,0
+INV-4-036,Summit,None,2856,-9,1,18,0
+INV-4-037,Summit,Price discrepancy,736,-14,0,0,736
+INV-4-038,Summit,Approval pending,5580,15,1,23,0
+INV-4-039,Summit,None,4433,23,1,22,0
+INV-4-040,Summit,Approval pending,5026,0,0,0,0
+INV-4-041,Summit,Missing PO,3362,24,1,29,0
+INV-4-042,Summit,None,7657,27,1,7,0
+INV-4-043,Summit,Price discrepancy,3350,14,0,0,0
+INV-4-044,Summit,Price discrepancy,5033,6,1,26,0
+INV-4-045,Summit,None,3037,18,1,21,0
+INV-4-046,Summit,Approval pending,1474,-20,0,0,1474
+INV-4-047,Summit,Approval pending,7714,16,0,0,0
+INV-4-048,Summit,Price discrepancy,7318,24,0,0,0
+INV-4-049,Summit,Approval pending,4468,18,0,0,0
+INV-4-050,Summit,Missing PO,662,4,0,0,0
+INV-4-051,Summit,Price discrepancy,4172,12,1,23,0
+INV-4-052,Summit,Approval pending,4763,-16,0,0,4763
+INV-4-053,Summit,Approval pending,2664,-4,0,0,2664
+INV-4-054,Summit,Price discrepancy,7926,-10,1,30,0
+INV-4-055,Summit,Missing PO,4942,24,0,0,0
+INV-4-056,Summit,Price discrepancy,3673,7,0,0,0
+INV-4-057,Summit,Price discrepancy,1430,-11,1,32,0
+INV-4-058,Summit,Missing PO,6760,-16,0,0,6760
+INV-4-059,Summit,Price discrepancy,1612,20,1,24,0
+INV-4-060,Summit,Price discrepancy,4518,-20,1,19,0
+INV-4-061,Summit,None,550,-15,1,20,0
+INV-4-062,Summit,Price discrepancy,7526,5,1,21,0
+INV-4-063,Summit,Price discrepancy,7149,-5,0,0,7149
+INV-4-064,Summit,Price discrepancy,7170,6,1,28,0
+INV-4-065,Summit,None,3855,24,1,23,0
+INV-4-066,Summit,Missing PO,8392,27,0,0,0
+INV-4-067,Summit,Price discrepancy,5614,20,0,0,0
+INV-4-068,Summit,Missing PO,5355,-7,0,0,5355
+INV-4-069,Summit,Approval pending,4580,14,1,28,0
+INV-4-070,Summit,None,3686,21,1,6,0
+INV-4-071,Summit,None,2259,6,1,8,0
+INV-4-072,Summit,Price discrepancy,5878,-19,0,0,5878

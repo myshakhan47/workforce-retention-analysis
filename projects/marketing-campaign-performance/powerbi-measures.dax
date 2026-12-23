@@ -1,0 +1,5 @@
+Revenue = SUM(Fact[revenue])
+Spend = SUM(Fact[spend])
+ROAS = DIVIDE(SUM(Fact[revenue]), SUM(Fact[spend]))
+CAC = DIVIDE(SUM(Fact[spend]), SUM(Fact[customers]))
+CTR = DIVIDE(SUM(Fact[clicks]), SUM(Fact[impressions]))

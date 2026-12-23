@@ -27,3 +27,11 @@ The following exercises use synthetic data. Each links to SQL, results and decis
 [Download the four-view retail dashboard](https://github.com/myshakhan47/workforce-retention-analysis/raw/refs/heads/main/business/dashboard.html) · [Inspect the Python build](https://github.com/myshakhan47/workforce-retention-analysis/blob/main/business/build.py)
 
 Open downloaded HTML files locally to use the filters. The projects use SQLite, Python and offline HTML. CSV exports support further exploration in Excel, Power BI or Tableau.
+
+## Additional applied analytics cases
+
+- [Marketing campaign performance](projects/marketing-campaign-performance/) — Where should the next $10,000 of acquisition budget go?
+- [Accounts payable control tower](projects/accounts-payable-control/) — Which supplier or invoice issue is driving overdue exposure?
+- [Service operations capacity](projects/service-operations-capacity/) — Which service region needs scheduling or capacity investigation?
+
+Each includes an interactive HTML prototype, SQL, Power BI measures, Tableau calculations and a reconciliation script. The native BI editions have not been published.

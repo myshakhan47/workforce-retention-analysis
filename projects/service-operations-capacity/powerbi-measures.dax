@@ -1,0 +1,5 @@
+Scheduled hours = SUM(Fact[scheduled_hours])
+Undelivered hours = SUM(Fact[scheduled_hours]) - SUM(Fact[delivered_hours])
+Delivery rate = DIVIDE(SUM(Fact[delivered_hours]), SUM(Fact[scheduled_hours]))
+Missed visit rate = DIVIDE(SUM(Fact[missed_visits]), SUM(Fact[scheduled_visits]))
+Overtime hours = SUM(Fact[overtime_hours])

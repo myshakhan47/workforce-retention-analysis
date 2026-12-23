@@ -1,0 +1,4 @@
+Invoice value = SUM(Fact[invoice_amount])
+Open overdue exposure = SUM(Fact[overdue_amount])
+Overdue open invoice rate = DIVIDE(CALCULATE(COUNTROWS(Fact), Fact[overdue_amount] > 0), CALCULATE(COUNTROWS(Fact), Fact[paid] = 0))
+Average paid cycle days = CALCULATE(AVERAGE(Fact[cycle_days]), Fact[paid] = 1)

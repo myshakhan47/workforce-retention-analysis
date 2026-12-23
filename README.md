@@ -34,3 +34,9 @@ The query excludes four records without an opening department, then nine more wi
 - Run `python build_case_study.py` using Python 3. It recreates both CSVs, runs the query in SQLite, and checks row counts, group suppression, and expected results. No additional packages are required.
 
 This project is a separate practice case. It does not use employee records or claim results from an academic model.
+
+## More business analytics cases
+
+- [Marketing campaign performance](projects/marketing-campaign-performance/) — Where should the next $10,000 of acquisition budget go?
+- [Accounts payable control tower](projects/accounts-payable-control/) — Which supplier or invoice issue is driving overdue exposure?
+- [Service operations capacity](projects/service-operations-capacity/) — Which service region needs scheduling or capacity investigation?
