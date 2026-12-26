@@ -1,0 +1,52 @@
+{
+  "total": 9668,
+  "type": {
+    "Movie": 7814,
+    "TV Show": 1854
+  },
+  "country_missing": 8996,
+  "added_missing": 9513,
+  "rating_missing": 337,
+  "genre": [
+    [
+      "Drama",
+      3687
+    ],
+    [
+      "Comedy",
+      2099
+    ],
+    [
+      "Action",
+      1657
+    ],
+    [
+      "Suspense",
+      1501
+    ],
+    [
+      "Kids",
+      1085
+    ],
+    [
+      "Documentary",
+      993
+    ],
+    [
+      "Special Interest",
+      980
+    ],
+    [
+      "Horror",
+      875
+    ],
+    [
+      "Romance",
+      674
+    ],
+    [
+      "Animation",
+      547
+    ]
+  ]
+}
