@@ -39,3 +39,5 @@ Each includes an interactive HTML prototype, SQL, Power BI measures, Tableau cal
 ## Streaming catalog intelligence
 
 - [Prime Video Content Intelligence](projects/prime-video-content-intelligence/) — 9,668 historical catalog titles; interactive content mix, genre coverage, release-year and age-rating exploration with documented BI measures and data-quality checks. [Download dashboard HTML](https://github.com/myshakhan47/workforce-retention-analysis/raw/refs/heads/main/projects/prime-video-content-intelligence/Prime_Video_Content_Intelligence.html) (open locally to interact).
+
+**[Open the published Prime Video Tableau dashboard](https://public.tableau.com/app/profile/mysha.fahmida.khan/viz/PrimeVideoContentIntelligence/PrimeVideoContentIntelligence)** — native four-chart dashboard with tested content-type cross-filtering.
