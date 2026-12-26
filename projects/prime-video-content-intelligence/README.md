@@ -2,6 +2,8 @@
 
 An independent, AI-assisted business analytics portfolio case study for Mysha Fahmida Khan. The interactive dashboard prototype uses the historical Amazon Prime catalog listing, not live subscriptions or audience engagement.
 
+[Open the published interactive Tableau dashboard](https://public.tableau.com/app/profile/mysha.fahmida.khan/viz/PrimeVideoContentIntelligence/PrimeVideoContentIntelligence) · [Download the dark-theme interactive prototype](Prime_Video_Content_Intelligence.html)
+
 ## Executive findings
 
 - **9,668** unique title IDs: 7,814 movies (80.8%) and 1,854 TV shows (19.2%).
@@ -15,7 +17,7 @@ An independent, AI-assisted business analytics portfolio case study for Mysha Fa
 1. Download the historical source [Amazon Prime Movies and TV Shows](https://www.kaggle.com/datasets/shivamb/amazon-prime-movies-and-tv-shows) by Shivam Bansal (CSV used from [public data mirror](https://github.com/undiscovered-genius/Netflix-Prime-Hotstar-Dashboard-Power-BI/blob/main/dataset/amazon_prime_titles.csv)).
 2. Run `python prepare.py amazon_prime_titles.csv output`. The script removes redundant IDs, trims metadata, separates movie minutes from series seasons, and preserves missing rating as Unspecified. All 9,668 input IDs are unique. It excludes plot descriptions, cast, and title names.
 3. Open the standalone HTML dashboard in a browser (save locally if viewing on GitHub). Filter by type, decade, or age classification; all charts and metrics recalculate.
-4. Follow the BI implementation guide for native Tableau / Power BI measures and the many-to-many genre bridge. Native workbooks are not yet published.
+4. Follow the BI implementation guide for native Tableau / Power BI measures and the many-to-many genre bridge. A native Tableau Public edition is published (four views with content-type cross-filtering); the Power BI edition remains an implementation guide. Tableau uses the first-listed genre to keep title counts exclusive; the HTML prototype shows all genre tags.
 
 ## Design rationale and limitations
 
