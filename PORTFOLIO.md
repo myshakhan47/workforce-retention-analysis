@@ -35,3 +35,7 @@ Open downloaded HTML files locally to use the filters. The projects use SQLite, 
 - [Service operations capacity](projects/service-operations-capacity/) — Which service region needs scheduling or capacity investigation?
 
 Each includes an interactive HTML prototype, SQL, Power BI measures, Tableau calculations and a reconciliation script. The native BI editions have not been published.
+
+## Streaming catalog intelligence
+
+- [Prime Video Content Intelligence](projects/prime-video-content-intelligence/) — 9,668 historical catalog titles; interactive content mix, genre coverage, release-year and age-rating exploration with documented BI measures and data-quality checks. [Download dashboard HTML](https://github.com/myshakhan47/workforce-retention-analysis/raw/refs/heads/main/projects/prime-video-content-intelligence/Prime_Video_Content_Intelligence.html) (open locally to interact).
