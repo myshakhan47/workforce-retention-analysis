@@ -1,0 +1,5 @@
+"defect_id","test_id","severity","status","owner_role","observed_result","recommended_remediation"
+"D01","T04","High","Open","Policy","Day 31 submission incorrectly allowed","Align date boundary rule and rerun T03–T04"
+"D02","T09","Critical","Open","Engineering","Duplicate active return created on rapid submit","Add idempotency key and unique active-return constraint; rerun T09–T10"
+"D03","T14","High","In progress","Finance","Partial quantity refunded full line amount","Prorate paid amount by returned quantity; rerun T13–T14"
+"D04","T18","Medium","Open","Engineering","Acknowledgment lost during timeout","Persist notification retry state and rerun T17–T18"
