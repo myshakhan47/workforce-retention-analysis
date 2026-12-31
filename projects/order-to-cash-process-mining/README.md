@@ -8,6 +8,10 @@
 
 [Download interactive dashboard](dashboard.html) — save the HTML file and open it locally; GitHub renders this source as a file, not a running dashboard.
 
+## Expanded v2 — six-month simulation
+
+[Explore the larger v2 project](v2/README.md) — **480 synthetic orders, 3,180 timestamped events**, six order cohorts, channel and priority comparisons, and completed/open/cancelled distinctions. The [expanded offline dashboard](v2/dashboard.html) adds segment filters, disposition, trend, variant, and transition analysis. v1 below is preserved as the beginner-friendly case. The two simulations are independent, not a measured improvement.
+
 ## Executive findings
 
 | Metric | Value |
