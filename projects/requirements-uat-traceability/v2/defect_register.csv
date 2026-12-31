@@ -1,0 +1,8 @@
+"defect_id","test_id","severity","owner_role","hypothesized_root_cause","proposed_remediation","status_after_rc2"
+"D01","T04","High","Policy","Date boundary inclusive/exclusive mismatch","Use approved inclusive day 30 rule; test days 30/31","Closed"
+"D02","T09","Critical","Engineering","Rapid click bypasses client guard","Add server idempotency; validate rapid click","Closed"
+"D03","T14","High","Finance","Calculation uses full amount instead of returned quantity","Apply prorated paid amount; rerun quantity tests","Closed"
+"D04","T18","Medium","Engineering","Notification job discarded after timeout","Persist retry state","Closed"
+"D05","T38","High","Finance","Business-day SLA uses calendar days in breach job","Replace calendar calculation; verify weekends","Open"
+"D06","T44","Medium","Returns Team","Partial receipt treated as complete","Preserve outstanding quantity; verify partial receipt","Closed"
+"D07","T29","Critical","Engineering","Network retry path bypasses new idempotency guard","Persist same idempotency key across retry path; verify T09/T29","Open"
