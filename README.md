@@ -1,4 +1,10 @@
-[Mysha Fahmida Khan · Analytics portfolio](PORTFOLIO.md) / [Retail dashboard and SQL cases](business/)
+[![Mysha Fahmida Khan · Business Analyst Portfolio](assets/portfolio-banner.svg)](PORTFOLIO.md)
+
+**[Start with the recruiter-friendly portfolio →](PORTFOLIO.md)**
+
+[Process mining](projects/order-to-cash-process-mining/) · [Requirements & UAT](projects/requirements-uat-traceability/) · [NYC 311](https://github.com/myshakhan47/nyc-311-heating-dashboard) · [LinkedIn](https://www.linkedin.com/in/khanmysha/)
+
+---
 
 # Workforce Retention Analysis | SQL
 
