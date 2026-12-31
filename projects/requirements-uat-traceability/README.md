@@ -36,3 +36,9 @@ The simulated release rule is all Must requirements passed **and** zero unresolv
 **Question:** Why isn't 100% traceability enough? Explain that linked tests can still fail or be blocked. Point to R05/T09/D02, then explain why duplicate submissions are a launch blocker even if most tests pass. Demonstrate your UAT gate, then describe the recommendation, remediation owner and retest plan.
 
 **Honesty and limits:** This is an AI-assisted, fictional practice case with synthetic data, requirements, defects and execution status. It is not a real employer project, not a live tested returns platform, and not an actual business outcome. Mysha should reproduce the calculation and understand the example before referring to it in an interview. No customer or employer information is used.
+
+## Expanded edition: two-cycle release control tower
+
+[Open ReturnFlow v2](v2/) · [Download dashboard](v2/dashboard.html) · [Reproduce metrics](v2/verify.py)
+
+Separate synthetic scenario: 18 requirements, 54 test cases, 108 simulated execution records, seven distinct defects. Executed-pass rate improves from 87.8% to 96.2%, but two unresolved Critical/High defects and three incomplete Must requirements keep the RC2 gate at **NO-GO**. Initial v1 data and metrics above are unchanged.
