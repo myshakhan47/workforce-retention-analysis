@@ -1,0 +1,10 @@
+activity_transition,mean_wait_hours,occurrences,total_wait_hours
+Credit hold → Credit approved,20.14,36,725
+Invoice issued → Payment received,14.00,120,1680
+Invoice correction → Invoice issued,14.00,30,420
+Credit approved → Order fulfilled,10.00,120,1200
+Invoice issued → Invoice correction,9.57,30,287
+Order fulfilled → Invoice issued,5.00,120,600
+Order received → Credit check,3.00,120,360
+Credit check → Credit approved,1.50,84,126
+Credit check → Credit hold,1.00,36,36
