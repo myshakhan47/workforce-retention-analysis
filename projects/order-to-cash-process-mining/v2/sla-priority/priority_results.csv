@@ -1,0 +1,5 @@
+variant,completed_orders,late_orders,late_pct,excess_hours,share_excess_pct
+Credit hold only,82,75,91.5,1201.0,38.3
+Invoice correction only,89,82,92.1,1003.0,32.0
+Both exceptions,25,25,100.0,919.0,29.3
+Straight-through,260,7,2.7,15.0,0.5
