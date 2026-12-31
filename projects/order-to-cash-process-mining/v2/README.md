@@ -8,6 +8,8 @@
 
 This is a synthetic, AI-assisted simulation with **480 orders and 3,180 event rows**. No production system, customer information, employer or client data, or live Celonis environment was used. v2 is a separate simulation; v1 vs v2 is not a measured process improvement.
 
+**New decision analysis:** [Beyond late orders — frequency versus severity](sla-priority/) compares which workflow has the highest number of late orders and which has the most descriptive time beyond target, with source data, SQL and a verified figure.
+
 ## Executive overview
 
 | KPI | Result | Denominator |
