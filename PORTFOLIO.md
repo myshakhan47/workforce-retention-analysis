@@ -1,43 +1,66 @@
-# Mysha Fahmida Khan
-**Business intelligence · Operations · People analytics**  
-M.S. in Business Analytics, Montclair State University · [LinkedIn](https://www.linkedin.com/in/khanmysha/)
+![Mysha Fahmida Khan — Business Analyst | BI | Process improvement](assets/portfolio-banner.svg)
 
-I build reports for people deciding where to look first. My work starts with a business question, checks how the numbers were counted, and ends with a recommendation and its limits.
+[LinkedIn](https://www.linkedin.com/in/khanmysha/) · [GitHub profile](https://github.com/myshakhan47)
 
-## Featured analysis · NYC 311
+## Why my background fits business analysis
 
-[![NYC heating request comparison](https://github.com/myshakhan47/nyc-311-heating-dashboard/raw/main/dashboard-preview.png)](https://github.com/myshakhan47/nyc-311-heating-dashboard)
+**Business Analytics, Montclair State University** · Interested in business analyst, BI analyst and operations analyst roles.
 
-[Explore the research](https://github.com/myshakhan47/nyc-311-heating-dashboard) · [Download interactive dashboard](https://github.com/myshakhan47/nyc-311-heating-dashboard/raw/refs/heads/main/dashboard.html)
+| Relevant experience | Evidence |
+| --- | --- |
+| Requirements and workflow analysis | Business Development Analyst internship at ComputerLog: collaborated with HR/IT on ShiftNPay requirements, tested caregiver workflows and documented onboarding-form gaps. |
+| Data quality and reporting | Graduate assistant at Montclair State: tracked Excel certification participation and pass rates across four sections (155 students). |
+| Process mining and BI | Celonis Academic Process Mining Fundamentals; coursework with SQL, Excel, Power BI, Tableau and Python. |
 
-Across 622,251 public requests, the share missing a closure date rose from 1.51% to 3.26%. I traced nearly 72% of the net increase in missing dates to the Bronx. [Matching 40 borough and month groups](https://github.com/myshakhan47/nyc-311-heating-dashboard/tree/main/research) showed that the later rate stayed at 3.22% after adjustment, compared with 1.51% in the earlier season.
+## Featured case studies — start here
 
-## Business case studies
+### 01 · Process improvement | [Order-to-cash process mining](projects/order-to-cash-process-mining/)
 
-The following exercises use synthetic data. Each links to SQL, results and decision notes.
+**Business question:** Where do orders get stuck, and what should the operations team investigate first?
 
-| Question | Finding |
-|---|---|
-| [Where should HR investigate departures?](https://github.com/myshakhan47/workforce-retention-analysis) | Support leads by share at 25%. Operations leads by count with 22. |
-| [Which channel retains more per sales dollar?](https://github.com/myshakhan47/workforce-retention-analysis/tree/main/business#sales-and-margin) | Stores retain 26.7 cents versus 15.4 cents online. |
-| [How concentrated is revenue?](https://github.com/myshakhan47/workforce-retention-analysis/tree/main/business#customer-frequency) | 187 of 546 buyers generate 57.3% of sales. |
-| [Where do delivery delays accumulate?](https://github.com/myshakhan47/workforce-retention-analysis/tree/main/business#delivery-performance) | Online orders account for 406 of 489 excess days. |
-| [Which hiring sources convert?](https://github.com/myshakhan47/workforce-retention-analysis/tree/main/business#recruitment-funnel) | Referrals lead in conversion, yet all three sources deliver 19–21 hires each. |
+120 simulated orders · 816 events · 40.8% beyond an illustrative 48-hour target. Credit-hold approval was the longest average transition (20.14 hours). The case compares process variants, rework and cycle times and recommends a targeted pilot.
 
-[Download the four-view retail dashboard](https://github.com/myshakhan47/workforce-retention-analysis/raw/refs/heads/main/business/dashboard.html) · [Inspect the Python build](https://github.com/myshakhan47/workforce-retention-analysis/blob/main/business/build.py)
+[Visual overview](projects/order-to-cash-process-mining/overview.svg) · [Interactive dashboard file](projects/order-to-cash-process-mining/dashboard.html) · [SQL](projects/order-to-cash-process-mining/analysis.sql)
 
-Open downloaded HTML files locally to use the filters. The projects use SQLite, Python and offline HTML. CSV exports support further exploration in Excel, Power BI or Tableau.
+*Celonis-inspired concepts: process discovery, variants, bottlenecks, KPIs and root-cause hypotheses. Implemented with SQL/HTML, not a live Celonis instance.*
 
-## Additional applied analytics cases
+### 02 · Business analysis | [Requirements & UAT sign-off](projects/requirements-uat-traceability/)
 
-- [Marketing campaign performance](projects/marketing-campaign-performance/) — Where should the next $10,000 of acquisition budget go?
-- [Accounts payable control tower](projects/accounts-payable-control/) — Which supplier or invoice issue is driving overdue exposure?
-- [Service operations capacity](projects/service-operations-capacity/) — Which service region needs scheduling or capacity investigation?
+**Business question:** Is an online returns workflow ready to launch?
 
-Each includes an interactive HTML prototype, SQL, Power BI measures, Tableau calculations and a reconciliation script. The native BI editions have not been published.
+12 of 12 requirements mapped; 18 of 22 executed tests passed (81.8%); three unresolved critical/high defects. The simulated decision is **no-go**. The case shows acceptance criteria, requirement-to-test links, defect priorities and a defensible release gate.
 
-## Streaming catalog intelligence
+[Visual overview](projects/requirements-uat-traceability/preview.svg) · [Interactive dashboard file](projects/requirements-uat-traceability/dashboard.html) · [Requirements matrix](projects/requirements-uat-traceability/requirements.csv)
 
-- [Prime Video Content Intelligence](projects/prime-video-content-intelligence/) — 9,668 historical catalog titles; interactive content mix, genre coverage, release-year and age-rating exploration with documented BI measures and data-quality checks. [Download dashboard HTML](https://github.com/myshakhan47/workforce-retention-analysis/raw/refs/heads/main/projects/prime-video-content-intelligence/Prime_Video_Content_Intelligence.html) (open locally to interact).
+### 03 · Data quality & BI | [NYC 311 heating requests](https://github.com/myshakhan47/nyc-311-heating-dashboard)
 
-**[Open the published Prime Video Tableau dashboard](https://public.tableau.com/app/profile/mysha.fahmida.khan/viz/PrimeVideoContentIntelligence/PrimeVideoContentIntelligence)** — native four-chart dashboard with tested content-type cross-filtering.
+**Business question:** Can we compare service response times if the underlying records are incomplete?
+
+622,251 public service requests across two heating seasons. The proportion missing a closure date rose from 1.51% to 3.26%. The project compares like boroughs and months and documents limits: administrative closure is not proof of a repair.
+
+[Dashboard preview & definitions](https://github.com/myshakhan47/nyc-311-heating-dashboard) · [Research brief & reproducible analysis](https://github.com/myshakhan47/nyc-311-heating-dashboard/tree/main/research)
+
+---
+
+## More analytics cases
+
+| Case | Business focus |
+| --- | --- |
+| [Workforce retention](README.md) | SQL · HR metrics and departure trends |
+| [Retail sales and returns](business/) | Margin, customer concentration and delivery operations |
+| [Marketing campaigns](projects/marketing-campaign-performance/) | Revenue efficiency and acquisition |
+| [Accounts payable](projects/accounts-payable-control/) | Invoice and supplier risk |
+| [Service capacity](projects/service-operations-capacity/) | Resource utilization and scheduling |
+| [Prime Video catalog](projects/prime-video-content-intelligence/) | Catalog and rating metadata; both dashboard editions |
+
+## Tools & evidence
+
+**Process:** requirements gathering · workflow mapping · UAT · gap analysis · KPI definitions · process mining fundamentals
+
+**Analytics:** SQL · Excel · Power BI · Tableau · Python · data validation
+
+**Credentials:** Celonis Academic Process Mining Fundamentals · INFORMS Foundations of Data Ethics
+
+The portfolio contains independent AI-assisted practice cases. Fictional datasets and simulated outcomes are labeled; NYC 311 uses published aggregate data. No client performance or savings are claimed. The HTML dashboards are downloadable interactive files; open locally to use filters. Each featured case has a GitHub-rendered preview or documented result, and the two Business Analyst cases have verified Python and SQLite calculations. Native BI versions are separate from HTML prototypes.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/khanmysha/)
