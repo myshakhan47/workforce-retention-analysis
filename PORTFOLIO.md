@@ -14,23 +14,23 @@
 
 ## Featured case studies — start here
 
-### 01 · Process improvement | [Order-to-cash process mining](projects/order-to-cash-process-mining/)
+### 01 · Process improvement | [Order-to-cash process mining](projects/order-to-cash-process-mining/v2/)
 
 **Business question:** Where do orders get stuck, and what should the operations team investigate first?
 
-120 simulated orders · 816 events · 40.8% beyond an illustrative 48-hour target. Credit-hold approval was the longest average transition (20.14 hours). The case compares process variants, rework and cycle times and recommends a targeted pilot.
+480 simulated orders · 3,180 timestamped events · six monthly cohorts. Of 456 completed orders, 189 (41.4%) exceeded an illustrative 48-hour target. Credit-hold approval was the longest average transition (26.47 hours). The case compares channel, priority, process variants and incomplete orders, and recommends controls to pilot.
 
-[Visual overview](projects/order-to-cash-process-mining/overview.svg) · [Interactive dashboard file](projects/order-to-cash-process-mining/dashboard.html) · [SQL](projects/order-to-cash-process-mining/analysis.sql)
+[Visual overview](projects/order-to-cash-process-mining/v2/overview.svg) · [Interactive dashboard file](projects/order-to-cash-process-mining/v2/dashboard.html) · [SQL](projects/order-to-cash-process-mining/v2/analysis.sql) · [Beginner edition](projects/order-to-cash-process-mining/)
 
 *Celonis-inspired concepts: process discovery, variants, bottlenecks, KPIs and root-cause hypotheses. Implemented with SQL/HTML, not a live Celonis instance.*
 
-### 02 · Business analysis | [Requirements & UAT sign-off](projects/requirements-uat-traceability/)
+### 02 · Business analysis | [Requirements & UAT sign-off](projects/requirements-uat-traceability/v2/)
 
 **Business question:** Is an online returns workflow ready to launch?
 
-12 of 12 requirements mapped; 18 of 22 executed tests passed (81.8%); three unresolved critical/high defects. The simulated decision is **no-go**. The case shows acceptance criteria, requirement-to-test links, defect priorities and a defensible release gate.
+18 requirements · 54 test scenarios · 108 execution records across two simulated release cycles. Executed-test pass rate improved from 87.8% to 96.2%, but two unresolved critical/high defects and incomplete mandatory acceptance mean **no-go**. The case shows traceability, regression tests, remedial ownership and an evidence-based release gate.
 
-[Visual overview](projects/requirements-uat-traceability/preview.svg) · [Interactive dashboard file](projects/requirements-uat-traceability/dashboard.html) · [Requirements matrix](projects/requirements-uat-traceability/requirements.csv)
+[Visual overview](projects/requirements-uat-traceability/v2/preview.svg) · [Interactive dashboard file](projects/requirements-uat-traceability/v2/dashboard.html) · [Requirements matrix](projects/requirements-uat-traceability/v2/requirements.csv) · [Beginner edition](projects/requirements-uat-traceability/)
 
 ### 03 · Data quality & BI | [NYC 311 heating requests](https://github.com/myshakhan47/nyc-311-heating-dashboard)
 
