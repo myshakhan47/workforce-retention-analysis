@@ -1,0 +1,5 @@
+RC1 status,Pass,Fail,Blocked,Not run
+Pass,42,1,0,0
+Fail,5,1,0,0
+Blocked,2,0,1,0
+Not run,1,0,0,1
