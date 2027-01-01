@@ -6,6 +6,8 @@
 
 ![Executive sign-off preview](preview.svg)
 
+**New release decision analysis:** [Regression testing — why a higher pass rate is not enough](release-change/) pairs all 54 test cases across cycles, identifies eight improvements and one regression, and includes a verified transition matrix and follow-up plan.
+
 ## Executive decision: keep release on hold
 This expanded fictional scenario asks whether a self-service returns platform should be approved after two simulated user acceptance cycles. The two cycles share the same 18 requirements and 54 cases, so the metrics are directly comparable. The v1 project remains an earlier separate 12-requirement, 24-test scenario and is not merged into this history.
 
