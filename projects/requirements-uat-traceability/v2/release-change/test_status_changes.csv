@@ -1,0 +1,55 @@
+test_id,requirement_id,scenario,suite,moscow,rc1_status,rc2_status,rc1_defect,rc2_defect,change_type,rc2_defect_severity,requirement_owner
+T01,R01,Valid purchaser and order,Core,Must,Pass,Pass,,,Unchanged,,Customer Ops
+T02,R01,Different account requests same order,Core,Must,Pass,Pass,,,Unchanged,,Customer Ops
+T03,R02,Day 30 after delivery,Core,Must,Pass,Pass,,,Unchanged,,Policy
+T04,R02,Day 31 after delivery,Core,Must,Fail,Pass,D01,,Improved to pass,,Policy
+T05,R03,Final-sale line,Core,Must,Pass,Pass,,,Unchanged,,Policy
+T06,R03,Returnable line in mixed cart,Core,Must,Pass,Pass,,,Unchanged,,Policy
+T07,R04,Blank reason,Core,Must,Pass,Pass,,,Unchanged,,Customer Ops
+T08,R04,Reason selected,Core,Must,Pass,Pass,,,Unchanged,,Customer Ops
+T09,R05,Double click submit,Core,Must,Fail,Pass,D02,,Improved to pass,,Engineering
+T10,R05,Existing active request,Core,Must,Pass,Pass,,,Unchanged,,Engineering
+T11,R06,Valid request,Core,Must,Pass,Pass,,,Unchanged,,Customer Ops
+T12,R06,Processing error,Core,Must,Pass,Pass,,,Unchanged,,Customer Ops
+T13,R07,Discounted line paid $80,Core,Must,Pass,Pass,,,Unchanged,,Finance
+T14,R07,2 of 4 items paid $100,Core,Must,Fail,Pass,D03,,Improved to pass,,Finance
+T15,R08,Original card payment,Core,Must,Pass,Pass,,,Unchanged,,Finance
+T16,R08,Payment gateway unavailable,Core,Must,Blocked,Pass,,,Improved to pass,,Finance
+T17,R09,Normal notification service,Core,Should,Pass,Pass,,,Unchanged,,Customer Ops
+T18,R09,Notification timeout,Core,Should,Fail,Pass,D04,,Improved to pass,,Customer Ops
+T19,R10,Damaged item scanned,Core,Should,Pass,Pass,,,Unchanged,,Returns Team
+T20,R10,Order line cannot be matched,Core,Should,Pass,Pass,,,Unchanged,,Returns Team
+T21,R11,Authorized agent accesses log,Core,Should,Pass,Pass,,,Unchanged,,Compliance
+T22,R11,Non-agent accesses audit log,Core,Should,Pass,Pass,,,Unchanged,,Compliance
+T23,R12,Keyboard-only navigation,Core,Could,Pass,Pass,,,Unchanged,,Customer Ops
+T24,R12,Screen-reader validation message,Core,Could,Not run,Pass,,,Improved to pass,,Customer Ops
+T25,R01,Expired session while viewing order,Regression,Must,Pass,Pass,,,Unchanged,,Customer Ops
+T26,R02,Invalid delivery timestamp,Regression,Must,Pass,Pass,,,Unchanged,,Policy
+T27,R03,Direct URL for final-sale item,Regression,Must,Pass,Pass,,,Unchanged,,Policy
+T28,R04,Invalid free-text input,Regression,Must,Pass,Pass,,,Unchanged,,Customer Ops
+T29,R05,Retry after connection drops,Regression,Must,Pass,Fail,,D07,Regression,Critical,Engineering
+T30,R06,Reference after refresh,Regression,Must,Pass,Pass,,,Unchanged,,Customer Ops
+T31,R07,Three units paid $100; one refunded,Regression,Must,Pass,Pass,,,Unchanged,,Finance
+T32,R08,Duplicate gateway callback,Regression,Must,Pass,Pass,,,Unchanged,,Finance
+T33,R09,Duplicate callback,Regression,Should,Pass,Pass,,,Unchanged,,Customer Ops
+T34,R10,Exception resolved by authorized agent,Regression,Should,Pass,Pass,,,Unchanged,,Returns Team
+T35,R11,Status changes in quick succession,Regression,Should,Pass,Pass,,,Unchanged,,Compliance
+T36,R12,Visible focus indicator,Regression,Could,Pass,Pass,,,Unchanged,,Customer Ops
+T37,R13,At day five business days,Expansion,Must,Pass,Pass,,,Unchanged,,Finance
+T38,R13,Day six business days,Expansion,Must,Fail,Fail,D05,D05,Unchanged,High,Finance
+T39,R13,Weekend spans approval window,Expansion,Must,Pass,Pass,,,Unchanged,,Finance
+T40,R14,Valid mail-in request,Expansion,Should,Pass,Pass,,,Unchanged,,Logistics
+T41,R14,Label service times out then retries,Expansion,Should,Pass,Pass,,,Unchanged,,Logistics
+T42,R14,Store return option,Expansion,Should,Pass,Pass,,,Unchanged,,Logistics
+T43,R15,All expected units scanned,Expansion,Should,Pass,Pass,,,Unchanged,,Returns Team
+T44,R15,One of three units scanned,Expansion,Should,Fail,Pass,D06,,Improved to pass,,Returns Team
+T45,R15,Unexpected item scanned,Expansion,Should,Pass,Pass,,,Unchanged,,Returns Team
+T46,R16,Customer inspects own approved return,Expansion,Must,Pass,Pass,,,Unchanged,,Privacy
+T47,R16,Agent exports customer list,Expansion,Must,Pass,Pass,,,Unchanged,,Privacy
+T48,R16,Other customer attempts direct reference,Expansion,Must,Blocked,Pass,,,Improved to pass,,Privacy
+T49,R17,Known ledger of five unique requests,Expansion,Should,Pass,Pass,,,Unchanged,,Analytics
+T50,R17,Same event delivered twice,Expansion,Should,Pass,Pass,,,Unchanged,,Analytics
+T51,R17,Late event after day close,Expansion,Should,Not run,Not run,,,Unchanged,,Analytics
+T52,R18,Agent attempts supervisor override,Expansion,Must,Pass,Pass,,,Unchanged,,Security
+T53,R18,Supervisor overrides with reason,Expansion,Must,Pass,Pass,,,Unchanged,,Security
+T54,R18,Override without reason,Expansion,Must,Blocked,Blocked,,,Unchanged,,Security
